@@ -1,4 +1,4 @@
-# WORLDVIEW — PLANCC
+# Worldview Geo — Geospatial Visualization Platform
 
 A browser-based geospatial visualization workspace for exploring publicly available information on an interactive map. Built with TypeScript, React and MapLibre GL JS, with server-side integrations for external data sources.
 
